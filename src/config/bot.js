@@ -458,7 +458,7 @@ export const botConfig = {
     // Community engagement systems.
     tickets: true,
     giveaways: true,
-    birthday: true,
+    RTPSET: true,
     counter: true,
 
     // Security and self-service systems.
