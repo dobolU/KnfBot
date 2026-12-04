@@ -530,7 +530,7 @@ if (configErrors.length > 0) {
 export const BotConfig = botConfig;
 
 const COMMAND_CATEGORY_FEATURE_MAP = {
-  birthday: "birthday",
+  RTPSET: "RTPSET",
   community: "community",
   economy: "economy",
   fun: "fun",
